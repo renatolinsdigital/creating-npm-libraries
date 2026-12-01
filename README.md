@@ -1,6 +1,8 @@
 # Creating and publishing libraries on NPM
 *Essential notes by Renato Lins*
 
+![Repository banner](./banner/banner.png)
+
 A library is code you write once and reuse many times: in your other projects, in your team's products, or in the projects of strangers around the world. The npm registry is where most of the JavaScript ecosystem shares that code, and publishing to it is simpler than it looks: a folder, a `package.json` file, a version number, and one command. What takes care, and what this tutorial focuses on, is everything around that command: choosing what goes into the package, making it work for both ESM and CommonJS consumers, versioning it honestly, releasing it in a repeatable way, and recovering when a release goes wrong.
 
 __npm, the registry and npmjs.com:__ The word "npm" is used for three different things. There is the __command-line tool__ (`npm`) that comes with Node.js, the __registry__ (the public server at `registry.npmjs.org` that stores every published package), and the __website__ (npmjs.com), where each package has a page, a search and download statistics. Publishing means sending a package from the first to the second; the third one just displays the result.
